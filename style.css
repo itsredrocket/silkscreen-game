@@ -1,0 +1,48 @@
+body{
+    margin:0;
+    overflow:hidden;
+    font-family:Arial, sans-serif;
+}
+
+#game{
+    width:100vw;
+    height:100vh;
+    background:linear-gradient(#87CEEB,#E0F6FF);
+    position:relative;
+}
+
+#player{
+    width: 300px;px;
+    height: 300px;px;
+
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+
+    background-image:url("assets/player/player.png");
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+}
+
+#score{
+    position:absolute;
+    top:10px;
+    left:10px;
+    font-size:24px;
+    font-weight:bold;
+    z-index:100;
+}
+
+.shirt{
+    width:100px;
+    height:100px;
+    position:absolute;
+    top:0;
+
+    background-image:url("assets/shirts/shirt.png");
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+}
